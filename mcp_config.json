@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "orange3": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["mcp_server/orange3_mcp_server.py"],
+      "env": {},
+      "description": "Orange3 data mining toolkit. Exposes tools to load data, train models, evaluate performance, and generate .ows workflow files.",
+      "capabilities": {
+        "tools": true
+      }
+    }
+  }
+}
